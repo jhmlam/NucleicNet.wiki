@@ -1,6 +1,6 @@
 
 # Introduction
-The NucleicNet is hosted on our webserver (http://www.cbrc.kaust.edu.sa/NucleicNet/). Here, we distribute a version that operates on Linux (Centos/Ubuntu). Users may also refer to other pages on this Wiki for a more detailed discussion on file formats and installation.
+The NucleicNet is hosted on our webserver (http://www.cbrc.kaust.edu.sa/NucleicNet/). Here, we distribute a version that operates on Linux (Centos/Ubuntu). Users may also refer to other pages of this Wiki for a more detailed discussion on file formats and installation.
 # Dependencies
 The NucleicNet depends on the following publicly available software to run efficiently. Users should refer to their instruction and licenses for their prerequisite installation.
 > 1. Python 3.6.7 (https://www.python.org/downloads/release/python-367/) Primary programming language
