@@ -20,6 +20,8 @@ To exit from the environment, run the following.
 
 > > source deactivate nucleicnet
 
+Typically, installation should require less than 15 minutes on a 64-core workstation.
+
 # How to Use NucleicNet
 The NucleicNet works on protein atomic model(s) written in PDB file format. Further specification on the input PDB file can be found in [Specification on PDB input files](https://github.com/NucleicNet/NucleicNet/wiki/Specification-on-PDB-input-files). Users can put PDB file(s) into the "GridData" Folder for their analysis. After which, run the following:
 > > \# Generate features for protein atomic models
