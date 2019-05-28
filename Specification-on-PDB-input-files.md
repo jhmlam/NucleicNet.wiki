@@ -10,4 +10,4 @@ The NucleicNet operates on protein inputs in [PDB file format](http://www.wwpdb.
 > > * The file name should not contain non-alphanumeric other than "." in ".pdb".
 > * Include Chain ID and all fields intact as indicated by ftp://ftp.wwpdb.org/pub/pdb/doc/format_descriptions/Format_v33_Letter.pdf
 > * Both residue and atom index needs to be in base-10 integer. (Some PDB files are written with base-16 integers to accommodate for their very large size. Currently, these files are unsupported.)
-> * Protein residues are recommended to be intact atom-wise. Users may call PDBfixer (https://anaconda.org/omnia/pdbfixer) to fulfil this requirement or simply remove the residue that are not intact.
+> * Protein residues are recommended to be intact atom-wise. Users may call PDBfixer (https://anaconda.org/omnia/pdbfixer) to fulfil this requirement or simply remove the residues that are not intact.
