@@ -4,7 +4,7 @@ The NucleicNet is hosted on our webserver (http://www.cbrc.kaust.edu.sa/NucleicN
 
 * [Specification on PDB input files](https://github.com/NucleicNet/NucleicNet/wiki/Specification-on-PDB-input-files) for a more detailed discussion on valid input PDB file formats and how to produce them.
 
-* for instructions on using the command line.
+* [How to Use NucleicNet with Command Line](https://github.com/NucleicNet/NucleicNet/wiki/How-to-Use-NucleicNet-with-Command-Line) for instructions on using the command line.
 
 * for instructions on using the webserver.
 
@@ -30,7 +30,7 @@ To exit from the environment, run the following.
 
 Typically, installation should require less than 15 minutes on a 64-core workstation.
 
-# How to Use NucleicNet
+# How to Use NucleicNet with Command Line
 The NucleicNet works on protein atomic model(s) written in PDB file format. Further specification on the input PDB file can be found in [Specification on PDB input files](https://github.com/NucleicNet/NucleicNet/wiki/Specification-on-PDB-input-files). Users can put PDB file(s) into the "GridData" Folder for their analysis. After which, run the following:
 > > \# Generate features for protein atomic models
 
