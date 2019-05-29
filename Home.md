@@ -1,6 +1,6 @@
 
 # Introduction
-The NucleicNet is hosted on our webserver (http://www.cbrc.kaust.edu.sa/NucleicNet/). Here, we distribute a version that operates on Linux machines (Centos 7 /Ubuntu >= 16). Users may also refer to [Specification on PDB input files](https://github.com/NucleicNet/NucleicNet/wiki/Specification-on-PDB-input-files) for a more detailed discussion on valid PDB file formats and how to produce them.
+The NucleicNet is hosted on our webserver (http://www.cbrc.kaust.edu.sa/NucleicNet/). Here, we distribute a version that operates on Linux machines (Centos 7 /Ubuntu >= 16). Users may also refer to [Specification on PDB input files](https://github.com/NucleicNet/NucleicNet/wiki/Specification-on-PDB-input-files) for a more detailed discussion on valid input PDB file formats and how to produce them.
 
 # Dependencies
 The NucleicNet depends on the following publicly available software to run efficiently. Users should refer to their instruction and licenses for their prerequisite installation.
