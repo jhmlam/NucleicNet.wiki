@@ -11,7 +11,8 @@ The NucleicNet depends on the following publicly available software to run effic
 > 5. Pymol 2.3 (https://pymol.org/2/) Visualisation of Binding Pockets
 > 6. cuda 8.0.61 and cudNN5.1 (https://developer.nvidia.com/rdp/cudnn-archive) Speed-up of deep learning operations.
 
-After installing the prerequisite dependencies, run the following to configure the Python environment.
+
+After installing the prerequisite dependencies, download our NucleicNet repository by clicking the green "Clone or download" button on our code page. Decompress the package. Run the following within the decompressed folder to configure the Python environment.
 
 > > conda env create -f py3_env.yml
 
