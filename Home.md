@@ -6,7 +6,7 @@
 
 * [How to Use NucleicNet with Command Line](https://github.com/NucleicNet/NucleicNet/wiki/How-to-Use-NucleicNet-with-Command-Line) for instructions on using the NucleicNet command line.
 
-* for instructions on using the NucleicNet webserver.
+* [How to Use NucleicNet with Webserver](https://github.com/NucleicNet/NucleicNet/wiki/How-to-Use-NucleicNet-with-Webserver)for instructions on using the NucleicNet webserver.
 
 # Dependencies
 The NucleicNet depends on the following publicly available software to run efficiently. Users should refer to their instruction and licenses for prerequisite installations.
