@@ -2,7 +2,7 @@
 # Introduction
 **The NucleicNet is hosted on our webserver (http://www.cbrc.kaust.edu.sa/NucleicNet/).** Here, we distribute a version that operates on Linux machines (Centos 7 /Ubuntu >= 16). Users may also refer to:
 
-* [Specification on PDB input files](https://github.com/NucleicNet/NucleicNet/wiki/Specification-on-PDB-input-files) for a more detailed discussion on valid input PDB file formats and how to produce them.A few example valid PDB input files are provided [here.](https://github.com/NucleicNet/NucleicNet/tree/master/GridData).
+* [Specification on PDB input files](https://github.com/NucleicNet/NucleicNet/wiki/Specification-on-PDB-input-files) for a more detailed discussion on valid input PDB file formats and how to produce them.A few example valid PDB input files are provided [here](https://github.com/NucleicNet/NucleicNet/tree/master/GridData).
 
 * [How to Use NucleicNet with Command Line](https://github.com/NucleicNet/NucleicNet/wiki/How-to-Use-NucleicNet-with-Command-Line) for instructions on using the NucleicNet command line.
 
