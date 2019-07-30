@@ -5,9 +5,11 @@ The NucleicNet is a software that analyse on protein atomic model to predict bin
 Three major utilities are provided on this [webserver](http://www.cbrc.kaust.edu.sa/NucleicNet/):
 > 1. Analyse custom protein surface 
 > * Users can upload protein structure written in PDB file format to our "Protein Surface Analysis" tab and follow instructions therein. This utility corresponds with Fig. 3 of our manuscript.
-
+> * Example of file upload can be found on https://github.com/NucleicNet/NucleicNet/tree/master/GridData.
 > 2. Generating Sequence Logo
 > * Users can upload additional RNA-protein complex structure to our "Logo" tab to generate sequence logos. This utility corresponds with Fig. 3-4 of our manuscript.
+> * Example of the first file upload can be found on https://github.com/NucleicNet/NucleicNet/tree/master/GridData. 
+> * Example of the second file upload can be found on https://github.com/NucleicNet/NucleicNet/tree/master/Control.
 > 3. Scoring miRNA loading preference
 > * Users can input comma-separated miRNA sequence on our "hAgo2-miRNA Scoring" tab and follow instructions therein. This utility corresponds with Fig. 5 of our manuscript.
 
