@@ -1,5 +1,5 @@
 # Valid input
-A few example valid PDB input files are provided [here](https://github.com/NucleicNet/NucleicNet/tree/master/GridData). The NucleicNet operates on protein inputs in [PDB file format](http://www.wwpdb.org/documentation/file-format-content/format33/v3.3.html). These file inputs should be placed in the "GridData" folder as indicated from our bash script. To allow a uniform processing of PDB files, users are recommended to check validity of their input files by observing the following criteria:
+A few example valid PDB input files are provided. The NucleicNet operates on protein inputs in [PDB file format](http://www.wwpdb.org/documentation/file-format-content/format33/v3.3.html). These file inputs should be placed in the "GridData" folder as indicated from our bash script. To allow a uniform processing of PDB files, users are recommended to check validity of their input files by observing the following criteria:
 
 > * Only contain rows starting with "ATOM" or "TER". Chain Termination indicated by "TER".
 > * The PDB file should not contain Hydrogen elements.
